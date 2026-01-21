@@ -1,2 +1,2 @@
 # patch-notes
-A public place to write some patch notes.
+Future patch notes will be added here.
